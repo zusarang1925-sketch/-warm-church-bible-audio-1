@@ -1,1 +1,17 @@
-# -warm-church-bible-audio-1
+# 따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 1
+
+따뜻한교회 2027 성경통독 앱 **따뜻한 말씀한끼**(https://zusarang1925-sketch.github.io/warm-church-bible-2027/)가 재생하는
+AI 성우 낭독 MP3 파일을 실어 두는 무료 GitHub Pages 저장소입니다.
+
+- 주소: https://zusarang1925-sketch.github.io/warm-church-bible-audio-1/
+- 파일 위치: `media/audio/`
+- 수록: **레위기 11장** · **잠언 1~18장** (19장)
+- 사양: 단일 성우 `ko-kr-assistant-5` · `48kbps` mono `24kHz` MP3 · `-18.5 LUFS` · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독
+- 앱의 목차 파일 `catalog.json`(`warm-church-bible-2027/media/audio/catalog.json`)이 이 저장소의 파일 주소를 항목별 `url`로 가리킵니다.
+
+| 책 | 장 | 파일 |
+|---|---|---|
+| 레위기 | 11장 | `media/audio/leviticus-11.mp3` |
+| 잠언 | 1~18장 | `media/audio/proverbs-01.mp3` ~ `proverbs-18.mp3` |
+
+설치·회원가입·광고 없음 · 교인 누구나 무료로 들을 수 있습니다.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 1</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 (레위기 11~27장 · 시편 1~150장 · 잠언 1~18장 · 요한복음 1~21장 · 로마서 1~16장 · 사도행전 1~28장 · 고린도전서 1~16장 · 고린도후서 1~13장 · 갈라디아서 1~6장 · 에베소서 1~6장 · 빌립보서 1~4장 · 골로새서 1~4장 · 데살로니가전서 1~5장 · 데살로니가후서 1~3장 · 디모데전서 1~6장 · 디모데후서 1~4장 · 디도서 1~3장 · 빌레몬서 1장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 (레위기 11~27장 · 시편 1~150장 · 잠언 1~18장 · 요한복음 1~21장 · 로마서 1~16장 · 사도행전 1~28장 · 고린도전서 1~16장 · 고린도후서 1~13장 · 갈라디아서 1~6장 · 에베소서 1~6장 · 빌립보서 1~4장 · 골로새서 1~4장 · 데살로니가전서 1~5장 · 데살로니가후서 1~3장 · 디모데전서 1~6장 · 디모데후서 1~4장 · 디도서 1~3장 · 빌레몬서 1장 · 히브리서 1~13장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -90,7 +90,10 @@
   <h2>빌레몬서 1장</h2>
   <ul id="phm"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 321장</footer>
+  <h2>히브리서 1~13장</h2>
+  <ul id="heb"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 334장</footer>
 </main>
 <script>
 (function () {
@@ -205,6 +208,11 @@
     [1, '2분 40초']
   ];
   renderList('phm', '빌레몬서', 'philemon', phm);
+  var heb = [
+    [1, '1분 55초'], [2, '2분 46초'], [3, '2분 13초'], [4, '2분 24초'], [5, '1분 53초'], [6, '2분 32초'], [7, '3분 34초'],
+    [8, '2분 1초'], [9, '3분 48초'], [10, '4분 39초'], [11, '5분 27초'], [12, '3분 58초'], [13, '3분 11초']
+  ];
+  renderList('heb', '히브리서', 'hebrews', heb);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {

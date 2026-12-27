@@ -5,7 +5,7 @@ AI 성우 낭독 MP3 파일을 실어 두는 무료 GitHub Pages 저장소입니
 
 - 주소: https://zusarang1925-sketch.github.io/-warm-church-bible-audio-1/
 - 파일 위치: `media/audio/`
-- 수록: **레위기 11~27장 (17장)** · **시편 1~150장 (150장)** · **잠언 1~18장 (18장)** · **요한복음 1~21장 (21장)** · **로마서 1~16장 (16장)** · **사도행전 1~28장 (28장)** · **고린도전서 1~16장 (16장)** · **고린도후서 1~13장 (13장)** — 총 279장
+- 수록: **레위기 11~27장 (17장)** · **시편 1~150장 (150장)** · **잠언 1~18장 (18장)** · **요한복음 1~21장 (21장)** · **로마서 1~16장 (16장)** · **사도행전 1~28장 (28장)** · **고린도전서 1~16장 (16장)** · **고린도후서 1~13장 (13장)** · **갈라디아서 1~6장 (6장)** · **에베소서 1~6장 (6장)** · **빌립보서 1~4장 (4장)** — 총 295장
 - 사양: 단일 성우 `ko-kr-assistant-5` · `48kbps` mono `24kHz` MP3 · `-18.5 LUFS` · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독
 - 앱의 목차 파일 `catalog.json`(`warm-church-bible-2027/media/audio/catalog.json`)이 이 저장소의 파일 주소를 항목별 `url`로 가리킵니다.
 
@@ -19,5 +19,8 @@ AI 성우 낭독 MP3 파일을 실어 두는 무료 GitHub Pages 저장소입니
 | 사도행전 | 1~28장 | `media/audio/acts-01.mp3` ~ `acts-28.mp3` |
 | 고린도전서 | 1~16장 | `media/audio/1corinthians-01.mp3` ~ `1corinthians-16.mp3` |
 | 고린도후서 | 1~13장 | `media/audio/2corinthians-01.mp3` ~ `2corinthians-13.mp3` |
+| 갈라디아서 | 1~6장 | `media/audio/galatians-01.mp3` ~ `galatians-06.mp3` |
+| 에베소서 | 1~6장 | `media/audio/ephesians-01.mp3` ~ `ephesians-06.mp3` |
+| 빌립보서 | 1~4장 | `media/audio/philippians-01.mp3` ~ `philippians-04.mp3` |
 
 설치·회원가입·광고 없음 · 교인 누구나 무료로 들을 수 있습니다.

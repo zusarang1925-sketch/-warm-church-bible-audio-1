@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>따뜻한 말씀한끼 — AI 성우 낭독 오디오 저장소 1</title>
-<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 (레위기 11~27장 · 시편 1~150장 · 잠언 1~18장 · 요한복음 1~21장 · 로마서 1~16장 · 사도행전 1~28장 · 고린도전서 1~16장)">
+<meta name="description" content="따뜻한교회 2027 성경통독 앱 '따뜻한 말씀한끼'의 AI 성우 낭독 MP3 파일 저장소 (레위기 11~27장 · 시편 1~150장 · 잠언 1~18장 · 요한복음 1~21장 · 로마서 1~16장 · 사도행전 1~28장 · 고린도전서 1~16장 · 고린도후서 1~13장)">
 <style>
   :root { color-scheme: light dark; }
   * { box-sizing: border-box; }
@@ -57,7 +57,10 @@
   <h2>고린도전서 1~16장</h2>
   <ul id="cor"></ul>
 
-  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 266장</footer>
+  <h2>고린도후서 1~13장</h2>
+  <ul id="sec"></ul>
+
+  <footer>단일 성우 ko-kr-assistant-5 · 48kbps mono 24kHz · -18.5 LUFS · 개역한글판(1961, 저작권 보호기간 만료 공용본) · 절 번호 없이 5절 문단 단위 낭독 · 수록 279장</footer>
 </main>
 <script>
 (function () {
@@ -127,6 +130,11 @@
     [14, '4분 40초'], [15, '6분 50초'], [16, '2분 36초']
   ];
   renderList('cor', '고린도전서', '1corinthians', cor);
+  var sec = [
+    [1, '3분 43초'], [2, '2분 17초'], [3, '2분 10초'], [4, '2분 28초'], [5, '2분 57초'], [6, '2분 17초'], [7, '3분 0초'],
+    [8, '3분 20초'], [9, '2분 10초'], [10, '2분 28초'], [11, '4분 15초'], [12, '3분 46초'], [13, '2분 11초']
+  ];
+  renderList('sec', '고린도후서', '2corinthians', sec);
   function renderList(id, name, slug, rows) {
     var ul = document.getElementById(id);
     rows.forEach(function (d) {
